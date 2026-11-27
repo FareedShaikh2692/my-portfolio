@@ -556,7 +556,7 @@
         <div class="section-head centered" data-reveal>
           <span class="eyebrow">Personal Projects</span>
           <h2 id="side-projects-title" class="section-title">Things I've built on my own time</h2>
-          <p class="section-desc">Full-stack SaaS products I designed, built and deployed solo, end to end — from database schema to UI to production hosting.</p>
+          <p class="section-desc">Full-stack web and mobile products I designed and built solo, from database schema to UI and hosting.</p>
         </div>
 
         <!-- Masfira Maison -->
@@ -686,6 +686,122 @@
                 <span class="tech-pill">SCIM 2.0</span><span class="tech-pill">Open-Meteo API</span><span class="tech-pill">node:test</span>
                 <span class="tech-pill">Vercel</span>
               </div>            </div>
+          </div>
+        </article>
+
+        <!-- PayBridge -->
+        <article class="project-block" data-reveal>
+          <div class="project-top">
+            <div>
+              <span class="project-kicker"><i class="bi bi-diagram-3"></i> Personal Project — Fintech Sandbox</span>
+              <h3 class="project-title">PayBridge — UAE-to-India Cross-Border Payments Prototype</h3>
+              <p class="project-tagline">A prototype platform for UAE-to-India cross-border payments, covering payment workflows, KYB, compliance, ledger management and settlement. It is an educational sandbox: everything is simulated and no real money moves.</p>
+              <a href="https://paybridge-web-red.vercel.app" target="_blank" rel="noopener" class="btn btn-sm btn-outline project-live-link"><i class="bi bi-box-arrow-up-right"></i> View Live</a>
+              <a href="https://paybridge-api.vercel.app/api/docs" target="_blank" rel="noopener" class="btn btn-sm btn-outline project-live-link"><i class="bi bi-code-slash"></i> API Docs</a>
+            </div>
+            <div class="project-role">
+              <div class="k">My Role</div>
+              <div class="v">Designed and built it as a solo project: data model, ledger, API, dashboard, tests and deployment.</div>
+            </div>
+          </div>
+
+          <div class="project-columns">
+            <div>
+              <h4 style="font-size:.78rem;text-transform:uppercase;letter-spacing:.06em;color:var(--text-muted);margin-bottom:14px;">What It Does</h4>
+              <div class="project-feature-grid">
+                <div class="project-feature"><i class="bi bi-check-circle-fill"></i> Simulated KYB onboarding and a funded AED wallet</div>
+                <div class="project-feature"><i class="bi bi-check-circle-fill"></i> Locked AED → INR quotes with fees shown up front</div>
+                <div class="project-feature"><i class="bi bi-check-circle-fill"></i> Double-entry ledger with hold, capture, settle and reversal</div>
+                <div class="project-feature"><i class="bi bi-check-circle-fill"></i> Compliance rules (threshold, velocity, country, mock sanctions and PEP) with a review queue</div>
+                <div class="project-feature"><i class="bi bi-check-circle-fill"></i> Maker-checker approval: a creator can never approve their own payment</div>
+                <div class="project-feature"><i class="bi bi-check-circle-fill"></i> Reconciliation between payments, provider records and ledger</div>
+              </div>
+            </div>
+
+            <div class="project-side">
+              <h4>Why It's Technically Interesting</h4>
+              <p class="project-why">Money is never stored as floating point, and the ledger balance is enforced by both the service and a deferred database trigger. Idempotency keys, explicit row locks and a transactional outbox keep payments correct under concurrency and retries, and every change writes to an append-only audit log.</p>
+              <h4>Tech Stack</h4>
+              <div class="tech-stack">
+                <span class="tech-pill">Next.js 15</span><span class="tech-pill">React 19</span><span class="tech-pill">TypeScript</span><span class="tech-pill">NestJS 11</span><span class="tech-pill">Prisma</span><span class="tech-pill">PostgreSQL</span><span class="tech-pill">Redis</span><span class="tech-pill">BullMQ</span><span class="tech-pill">Tailwind CSS</span><span class="tech-pill">Swagger</span><span class="tech-pill">Jest</span><span class="tech-pill">Playwright</span><span class="tech-pill">Vercel</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Hidayah -->
+        <article class="project-block" data-reveal>
+          <div class="project-top">
+            <div>
+              <span class="project-kicker"><i class="bi bi-phone"></i> Personal Project — Mobile App</span>
+              <h3 class="project-title">Hidayah — Quran, Hadith &amp; Duas Companion</h3>
+              <p class="project-tagline">A free app for reading and listening to the Quran, Hadith and daily Duas, with prayer times and Qibla direction. No ads, no accounts and no tracking. Available for Android, with iPhone coming soon.</p>
+              <a href="https://hidayah-api-flax.vercel.app/" target="_blank" rel="noopener" class="btn btn-sm btn-outline project-live-link"><i class="bi bi-box-arrow-up-right"></i> View Live</a>
+            </div>
+            <div class="project-role">
+              <div class="k">My Role</div>
+              <div class="v">Designed and built it as a solo project: mobile app, content pipeline, API, website and releases.</div>
+            </div>
+          </div>
+
+          <div class="project-columns">
+            <div>
+              <h4 style="font-size:.78rem;text-transform:uppercase;letter-spacing:.06em;color:var(--text-muted);margin-bottom:14px;">What It Does</h4>
+              <div class="project-feature-grid">
+                <div class="project-feature"><i class="bi bi-check-circle-fill"></i> All 114 surahs in Uthmani script with 6 Urdu and English translations</div>
+                <div class="project-feature"><i class="bi bi-check-circle-fill"></i> Recitation from 26 reciters, with verse highlighting and background playback</div>
+                <div class="project-feature"><i class="bi bi-check-circle-fill"></i> Over 47,000 narrations across 14 Hadith collections, graded with scholar attribution</div>
+                <div class="project-feature"><i class="bi bi-check-circle-fill"></i> Duas across all 132 chapters of Hisn al-Muslim, with transliteration</div>
+                <div class="project-feature"><i class="bi bi-check-circle-fill"></i> On-device prayer times, reminders and a live Qibla compass</div>
+                <div class="project-feature"><i class="bi bi-check-circle-fill"></i> Offline downloads, with bookmarks kept on the device</div>
+              </div>
+            </div>
+
+            <div class="project-side">
+              <h4>Why It's Technically Interesting</h4>
+              <p class="project-why">The religious text has to be exactly right, so a repeatable ingestion pipeline validates every import, records each source and licence, and keeps the old value whenever content changes. Narration audio is pinned to a hash of the text it speaks, so a corrected translation can never play outdated audio.</p>
+              <h4>Tech Stack</h4>
+              <div class="tech-stack">
+                <span class="tech-pill">React Native</span><span class="tech-pill">Expo</span><span class="tech-pill">TypeScript</span><span class="tech-pill">Fastify</span><span class="tech-pill">PostgreSQL</span><span class="tech-pill">Redis</span><span class="tech-pill">BullMQ</span><span class="tech-pill">AWS Polly</span><span class="tech-pill">Three.js</span><span class="tech-pill">Sentry</span><span class="tech-pill">Vercel</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- AeroFlow -->
+        <article class="project-block" data-reveal>
+          <div class="project-top">
+            <div>
+              <span class="project-kicker"><i class="bi bi-server"></i> Personal Project — Microservices Platform</span>
+              <h3 class="project-title">AeroFlow — Airline Operations &amp; Passenger Management</h3>
+              <p class="project-tagline">An event-driven airline platform with a staff operations console and a passenger booking and check-in portal. Payments, e-mail and SMS use mock providers.</p>
+            </div>
+            <div class="project-role">
+              <div class="k">My Role</div>
+              <div class="v">Designed and built it as a solo project: microservices, database design, frontend, tests and infrastructure configuration.</div>
+            </div>
+          </div>
+
+          <div class="project-columns">
+            <div>
+              <h4 style="font-size:.78rem;text-transform:uppercase;letter-spacing:.06em;color:var(--text-muted);margin-bottom:14px;">What It Does</h4>
+              <div class="project-feature-grid">
+                <div class="project-feature"><i class="bi bi-check-circle-fill"></i> Booking with PNR generation, interactive seat map and idempotent checkout</div>
+                <div class="project-feature"><i class="bi bi-check-circle-fill"></i> Online check-in with PDF boarding pass and QR code</div>
+                <div class="project-feature"><i class="bi bi-check-circle-fill"></i> Delay and cancellation workflows that notify passengers</div>
+                <div class="project-feature"><i class="bi bi-check-circle-fill"></i> Operations dashboard, live departures board and CSV reports</div>
+                <div class="project-feature"><i class="bi bi-check-circle-fill"></i> JWT with rotating refresh tokens and six-role access control</div>
+              </div>
+            </div>
+
+            <div class="project-side">
+              <h4>Why It's Technically Interesting</h4>
+              <p class="project-why">Eight Spring Boot services sit behind an API gateway and communicate through Kafka using a transactional outbox and idempotent consumers. Double booking is prevented with row locks and a partial unique index, proven by a ten-way concurrent seat race test.</p>
+              <h4>Tech Stack</h4>
+              <div class="tech-stack">
+                <span class="tech-pill">Java 21</span><span class="tech-pill">Spring Boot</span><span class="tech-pill">Spring Cloud Gateway</span><span class="tech-pill">Kafka</span><span class="tech-pill">PostgreSQL</span><span class="tech-pill">Redis</span><span class="tech-pill">React</span><span class="tech-pill">TypeScript</span><span class="tech-pill">Docker</span><span class="tech-pill">Kubernetes</span><span class="tech-pill">GitHub Actions</span><span class="tech-pill">Prometheus</span><span class="tech-pill">Grafana</span>
+              </div>
+            </div>
           </div>
         </article>
       </div>
