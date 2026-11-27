@@ -143,17 +143,19 @@
         headers: { Accept: "application/json" },
       })
         .then(function (response) {
-          loadingEl.classList.remove("d-block");
-          if (response.ok) {
-            sentEl.classList.add("d-block");
-            contactForm.reset();
-          } else {
-            throw new Error("Something went wrong sending your message. Please try emailing directly instead.");
-          }
+          // FormSubmit can answer 200 with success "false", so check the body as well
+          return response.json().then(function (data) {
+            if (!response.ok || String(data.success) !== "true") throw new Error("not sent");
+          });
         })
-        .catch(function (error) {
+        .then(function () {
           loadingEl.classList.remove("d-block");
-          errorEl.textContent = error.message || "Something went wrong. Please try emailing directly instead.";
+          sentEl.classList.add("d-block");
+          contactForm.reset();
+        })
+        .catch(function () {
+          loadingEl.classList.remove("d-block");
+          errorEl.textContent = "Your message could not be sent. Please email or WhatsApp me directly instead.";
           errorEl.classList.add("d-block");
         });
     });
