@@ -33,11 +33,12 @@
   <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet"></noscript>
 
   <!-- Icons -->
-  <link rel="preload" href="assets/vendor/bootstrap-icons/fonts/bi-subset3.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/vendor/bootstrap-icons/fonts/bi-subset4.woff2" as="font" type="font/woff2" crossorigin>
   <link href="assets/css/icons.css" rel="stylesheet">
 
   <!-- Site CSS -->
   <link href="assets/css/premium.css" rel="stylesheet">
+  <link href="assets/css/assistant.css" rel="stylesheet">
 
   <!-- Structured data -->
   <script type="application/ld+json">
@@ -140,6 +141,12 @@
             <a href="assets/files/Fareed_Shaikh_Resume.pdf" download class="btn btn-ghost"><i class="bi bi-download"></i> Download Resume</a>
           </div>
 
+          <div class="hero-quick">
+            <button type="button" class="quick-pill" data-assistant-open><i class="bi bi-mic"></i> Talk to my assistant</button>
+            <a class="quick-pill" href="#intro"><i class="bi bi-play-fill"></i> Watch video intro</a>
+            <a class="quick-pill" href="https://wa.me/971552375594?text=Hi%20Fareed%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20talk." target="_blank" rel="noopener"><i class="bi bi-whatsapp"></i> WhatsApp me</a>
+          </div>
+
           <div class="hero-meta">
             <span><i class="bi bi-geo-alt"></i> Dubai, UAE</span>
             <span><i class="bi bi-envelope"></i> fareedshaikh2692@gmail.com</span>
@@ -203,6 +210,39 @@
         <div class="stat-item" data-reveal data-reveal-delay="300">
           <div class="stat-num">End-to-End</div>
           <div class="stat-label">Engineering Ownership</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============== Skills ticker ============== -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track"><span>React.js ✦</span><span>Next.js ✦</span><span>Node.js ✦</span><span>.NET ✦</span><span>PostgreSQL ✦</span><span>React Native ✦</span><span>TypeScript ✦</span><span>AI Voice Agents ✦</span><span>RAG ✦</span><span>Docker ✦</span><span>Kubernetes ✦</span><span>Multi-Tenant SaaS ✦</span><span>Technical SEO ✦</span><span>React.js ✦</span><span>Next.js ✦</span><span>Node.js ✦</span><span>.NET ✦</span><span>PostgreSQL ✦</span><span>React Native ✦</span><span>TypeScript ✦</span><span>AI Voice Agents ✦</span><span>RAG ✦</span><span>Docker ✦</span><span>Kubernetes ✦</span><span>Multi-Tenant SaaS ✦</span><span>Technical SEO ✦</span></div>
+    </div>
+
+    <!-- ============== Video intro + voice CV ============== -->
+    <section id="intro" class="section" aria-labelledby="intro-title">
+      <div class="container">
+        <div class="section-head centered" data-reveal>
+          <span class="eyebrow">Intro</span>
+          <h2 id="intro-title" class="section-title">The short version</h2>
+          <p class="section-desc">A narrated 80-second video, or listen to it as a voice CV.</p>
+        </div>
+
+        <div class="intro-grid" data-reveal>
+          <video class="intro-video" controls playsinline preload="none" poster="assets/media/intro-poster.jpg" width="1280" height="720" aria-label="Video introduction to Fareed Shaikh">
+            <source src="assets/media/intro.mp4" type="video/mp4">
+            <track kind="captions" src="assets/media/intro.en.vtt" srclang="en" label="English">
+          </video>
+
+          <div class="intro-side">
+            <h3>Voice CV</h3>
+            <p>Computer-generated narration, based on my resume.</p>
+            <audio controls preload="none" src="assets/media/voice-cv.mp3" aria-label="Voice CV"></audio>
+            <details>
+              <summary>Read the transcript</summary>
+              <p>Meet Fareed Shaikh, a Senior Full Stack Developer based in Dubai, with more than six years of experience building web, mobile and AI-powered products. Most recently, at TeraLeads, the work covered TeraCRM end to end, built with React, Next.js, Node.js, TypeScript and PostgreSQL. Fareed also architected a multi-tenant AI voice-agent platform with a React Native companion app, using retrieval-augmented generation, Whisper transcription and real-time WebSockets. Behind the product: Twilio, Telnyx, Stripe and Razorpay integrations, Kafka and RabbitMQ queues, and Docker and Kubernetes deployments monitored with Sentry. Before that, at DAMAC Properties, Fareed built five enterprise applications for sales, HR and IT, and at Profecia Links, SaaS and social media products plus UAE PASS sign-in. Personal projects include AeroSight AI for construction intelligence, a review management platform and a bakery ordering system. Fareed holds a Master of Computer Science and is open to new opportunities. Get in touch by email or WhatsApp. Thanks for watching.</p>
+            </details>
+          </div>
         </div>
       </div>
     </section>
@@ -996,7 +1036,13 @@
 
   <a href="#hero" id="backToTop" class="back-to-top" aria-label="Back to top"><i class="bi bi-arrow-up"></i></a>
 
+  <div class="float-actions">
+    <button type="button" id="assistantOpen" class="float-btn float-ai" data-assistant-open aria-label="Talk to my assistant" aria-expanded="false" title="Talk to my assistant"><i class="bi bi-mic"></i></button>
+    <a class="float-btn float-wa" href="https://wa.me/971552375594?text=Hi%20Fareed%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20talk." target="_blank" rel="noopener" aria-label="Message me on WhatsApp" title="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+  </div>
+
   <script src="assets/js/premium.js"></script>
+  <script src="assets/js/assistant.js" defer></script>
 </body>
 
 </html>
