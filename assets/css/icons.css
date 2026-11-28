@@ -1,4 +1,4 @@
-@font-face{font-display:swap;font-family:"bootstrap-icons";src:url("../vendor/bootstrap-icons/fonts/bi-subset5.woff2") format("woff2")}
+@font-face{font-display:swap;font-family:"bootstrap-icons";src:url("../vendor/bootstrap-icons/fonts/bi-subset6.woff2") format("woff2")}
 .bi::before,[class^="bi-"]::before,[class*=" bi-"]::before{display:inline-block;font-family:bootstrap-icons!important;font-style:normal;font-weight:400!important;font-variant:normal;text-transform:none;line-height:1;vertical-align:-.125em;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
 .bi-activity::before{content:"\f66b"}
 .bi-arrow-down::before{content:"\f128"}
@@ -43,3 +43,6 @@
 .bi-x-lg::before{content:"\f659"}
 .bi-volume-up::before{content:"\f611"}
 .bi-volume-mute::before{content:"\f60d"}
+.bi-terminal::before{content:"\f5c3"}
+.bi-palette::before{content:"\f4b1"}
+.bi-bar-chart::before{content:"\f17e"}
